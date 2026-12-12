@@ -1,0 +1,71 @@
+{
+  "goal": "Порівняй Singleton, Factory Method, Abstract Factory, Adapter, Decorator, Observer і Strategy",
+  "decider": "rules",
+  "stop_reason": "max_steps",
+  "steps": 6,
+  "llm_calls": 6,
+  "actions": 6,
+  "final_answer": "Агент зупинився: вичерпано ліміт кроків (6) без фінальної відповіді.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "singleton"
+      },
+      "decision_summary": "Rule: pattern 'singleton' is mentioned but not observed yet.",
+      "observation": "singleton [creational]: Singleton (Одинак): гарантує, що клас має лише один екземпляр, і надає глобальну точку доступу до нього.",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "factory-method"
+      },
+      "decision_summary": "Rule: pattern 'factory-method' is mentioned but not observed yet.",
+      "observation": "factory-method [creational]: Factory Method (Фабричний метод): визначає інтерфейс створення об'єкта, але рішення про те, екземпляр якого класу створити, залишає підкласам. Інша назва в GoF — Virtual Constructor.",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "abstract-factory"
+      },
+      "decision_summary": "Rule: pattern 'abstract-factory' is mentioned but not observed yet.",
+      "observation": "abstract-factory [creational]: Abstract Factory (Абстрактна фабрика): надає інтерфейс для створення сімейств пов'язаних або залежних об'єктів без зазначення їхніх конкретних класів. Інша назва в GoF — Kit.",
+      "seconds": 0.0
+    },
+    {
+      "step": 4,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "adapter"
+      },
+      "decision_summary": "Rule: pattern 'adapter' is mentioned but not observed yet.",
+      "observation": "adapter [structural]: Adapter (Адаптер): перетворює інтерфейс класу на інший інтерфейс, якого очікують клієнти, і дає змогу працювати разом класам з несумісними інтерфейсами. Інша назва в GoF — Wrapper.",
+      "seconds": 0.0
+    },
+    {
+      "step": 5,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "decorator"
+      },
+      "decision_summary": "Rule: pattern 'decorator' is mentioned but not observed yet.",
+      "observation": "decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper.",
+      "seconds": 0.0
+    },
+    {
+      "step": 6,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "observer"
+      },
+      "decision_summary": "Rule: pattern 'observer' is mentioned but not observed yet.",
+      "observation": "observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe.",
+      "seconds": 0.0
+    }
+  ]
+}

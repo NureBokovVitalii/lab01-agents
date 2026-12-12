@@ -1,0 +1,51 @@
+{
+  "goal": "Порівняй Observer, Strategy і Decorator",
+  "decider": "rules",
+  "stop_reason": "finish",
+  "steps": 4,
+  "llm_calls": 4,
+  "actions": 3,
+  "final_answer": "Перевірені спостереження:\n- observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe.\n- strategy [behavioral]: Strategy (Стратегія): визначає сімейство алгоритмів, інкапсулює кожен із них і робить їх взаємозамінними, тож алгоритм можна змінювати незалежно від клієнтів, які ним користуються. Інша назва в GoF — Policy.\n- decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "observer"
+      },
+      "decision_summary": "Rule: pattern 'observer' is mentioned but not observed yet.",
+      "observation": "observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe.",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "strategy"
+      },
+      "decision_summary": "Rule: pattern 'strategy' is mentioned but not observed yet.",
+      "observation": "strategy [behavioral]: Strategy (Стратегія): визначає сімейство алгоритмів, інкапсулює кожен із них і робить їх взаємозамінними, тож алгоритм можна змінювати незалежно від клієнтів, які ним користуються. Інша назва в GoF — Policy.",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "decorator"
+      },
+      "decision_summary": "Rule: pattern 'decorator' is mentioned but not observed yet.",
+      "observation": "decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper.",
+      "seconds": 0.0
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "arguments": {
+        "answer": "Перевірені спостереження:\n- observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe.\n- strategy [behavioral]: Strategy (Стратегія): визначає сімейство алгоритмів, інкапсулює кожен із них і робить їх взаємозамінними, тож алгоритм можна змінювати незалежно від клієнтів, які ним користуються. Інша назва в GoF — Policy.\n- decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper."
+      },
+      "decision_summary": "Rule: every mentioned object has been observed.",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}
