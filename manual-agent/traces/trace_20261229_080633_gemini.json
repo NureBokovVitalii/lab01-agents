@@ -1,0 +1,51 @@
+{
+  "goal": "Порівняй Observer, Strategy і Decorator",
+  "decider": "gemini",
+  "stop_reason": "finish",
+  "steps": 4,
+  "llm_calls": 5,
+  "actions": 3,
+  "final_answer": "Порівняння паттернів:\n1. Observer (Спостерігач) є поведінковим паттерном, який визначає залежність «один до багатьох» між об'єктами для автоматичного сповіщення про зміну стану.\n2. Strategy (Стратегія) є поведінковим паттерном, який інкапсулює сімейство взаємозамінних алгоритмів, дозволяючи змінювати їх незалежно від клієнтів.\n3. Decorator (Декоратор) є структурним паттерном, який динамічно додає об'єкту нові обов'язки і слугує гнучкою альтернативою успадкуванню.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "observer"
+      },
+      "decision_summary": "Потрібно отримати деталі паттерна Observer для порівняння.",
+      "observation": "observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe.",
+      "seconds": 1.01
+    },
+    {
+      "step": 2,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "strategy"
+      },
+      "decision_summary": "Look up the second pattern, Strategy, to gather verified information for comparison.",
+      "observation": "strategy [behavioral]: Strategy (Стратегія): визначає сімейство алгоритмів, інкапсулює кожен із них і робить їх взаємозамінними, тож алгоритм можна змінювати незалежно від клієнтів, які ним користуються. Інша назва в GoF — Policy.",
+      "seconds": 2.39
+    },
+    {
+      "step": 3,
+      "action": "lookup_pattern",
+      "arguments": {
+        "name": "decorator"
+      },
+      "decision_summary": "Look up the third requested pattern, Decorator, before comparing all three.",
+      "observation": "decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper.",
+      "seconds": 0.91
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "arguments": {
+        "answer": "Порівняння паттернів:\n1. Observer (Спостерігач) є поведінковим паттерном, який визначає залежність «один до багатьох» між об'єктами для автоматичного сповіщення про зміну стану.\n2. Strategy (Стратегія) є поведінковим паттерном, який інкапсулює сімейство взаємозамінних алгоритмів, дозволяючи змінювати їх незалежно від клієнтів.\n3. Decorator (Декоратор) є структурним паттерном, який динамічно додає об'єкту нові обов'язки і слугує гнучкою альтернативою успадкуванню."
+      },
+      "decision_summary": "Усі необхідні патерни знайдено, формую порівняльну відповідь.",
+      "observation": null,
+      "seconds": 4.8
+    }
+  ]
+}

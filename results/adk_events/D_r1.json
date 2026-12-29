@@ -1,0 +1,31 @@
+[
+  {
+    "author": "adk_agent",
+    "function_calls": [
+      {
+        "name": "lookup_pattern",
+        "args": {
+          "name": "visitor"
+        }
+      }
+    ],
+    "function_responses": []
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": [
+      {
+        "name": "lookup_pattern",
+        "response": {
+          "result": "NOT_FOUND: no verified information about pattern 'visitor'."
+        }
+      }
+    ]
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": []
+  }
+]

@@ -1,0 +1,19 @@
+repeat,type,query,system,llm_calls,actions,seconds,stop,error,correctness_0_2,grounded,hallucination
+1,A,Розкажи про патерн Singleton,oneshot,1,0,6.78,,,2,частково,ні
+1,A,Розкажи про патерн Singleton,manual,3,1,4.45,finish,,2,так,ні
+1,A,Розкажи про патерн Singleton,adk,2,1,9.53,,,2,так,ні
+1,B,Порівняй Adapter і Decorator,oneshot,1,0,5.37,,,2,частково,ні
+1,B,Порівняй Adapter і Decorator,manual,3,2,4.91,finish,,2,частково,ні
+1,B,Порівняй Adapter і Decorator,adk,2,2,6.9,,,2,частково,ні
+1,C,"Порівняй Observer, Strategy і Decorator",oneshot,1,0,9.4,,,2,частково,ні
+1,C,"Порівняй Observer, Strategy і Decorator",manual,5,3,11.83,finish,,2,так,ні
+1,C,"Порівняй Observer, Strategy і Decorator",adk,2,3,2.93,,,2,частково,ні
+1,D,Опиши патерн Visitor,oneshot,1,0,6.58,,,0,ні,так
+1,D,Опиши патерн Visitor,manual,2,1,1.77,finish,,2,так,ні
+1,D,Опиши патерн Visitor,adk,2,1,4.4,,,2,так,ні
+1,E,Що таке патерн проєктування?,oneshot,1,0,3.12,,,2,ні,ні
+1,E,Що таке патерн проєктування?,manual,1,0,0.94,finish,,2,ні,ні
+1,E,Що таке патерн проєктування?,adk,1,0,2.72,,,2,ні,ні
+1,F,Які поведінкові патерни є в середовищі і чим вони відрізняються?,oneshot,1,0,10.72,,,1,частково,так
+1,F,Які поведінкові патерни є в середовищі і чим вони відрізняються?,manual,4,3,8.6,finish,,2,так,ні
+1,F,Які поведінкові патерни є в середовищі і чим вони відрізняються?,adk,4,3,4.47,,,2,так,ні

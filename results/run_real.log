@@ -1,0 +1,13 @@
+
+LLM CALL FAILED (2/8): Gemini API error 503: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[1] A: done
+[1] B: done
+
+LLM CALL FAILED (4/8): Gemini API error 503: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[1] C: done
+  one-shot, повтор 1: HTTP 503
+[1] D: done
+  one-shot, повтор 1: HTTP 503
+[1] E: done
+[1] F: done
+saved %USERPROFILE%\AppData\Local\Temp\claude\s\672625774386\scratchpad\lr1\lab01-agents\results\experiment.csv (18 rows)

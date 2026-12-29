@@ -1,0 +1,43 @@
+[
+  {
+    "author": "adk_agent",
+    "function_calls": [
+      {
+        "name": "lookup_pattern",
+        "args": {
+          "name": "adapter"
+        }
+      },
+      {
+        "name": "lookup_pattern",
+        "args": {
+          "name": "decorator"
+        }
+      }
+    ],
+    "function_responses": []
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": [
+      {
+        "name": "lookup_pattern",
+        "response": {
+          "result": "adapter [structural]: Adapter (Адаптер): перетворює інтерфейс класу на інший інтерфейс, якого очікують клієнти, і дає змогу працювати разом класам з несумісними інтерфейсами. Інша назва в GoF — Wrapper."
+        }
+      },
+      {
+        "name": "lookup_pattern",
+        "response": {
+          "result": "decorator [structural]: Decorator (Декоратор): динамічно додає об'єкту нові обов'язки і є гнучкою альтернативою породженню підкласів для розширення функціональності. Інша назва в GoF — Wrapper."
+        }
+      }
+    ]
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": []
+  }
+]

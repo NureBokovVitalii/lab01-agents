@@ -1,0 +1,79 @@
+[
+  {
+    "author": "adk_agent",
+    "function_calls": [
+      {
+        "name": "list_patterns_by_category",
+        "args": {
+          "category": "behavioral"
+        }
+      }
+    ],
+    "function_responses": []
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": [
+      {
+        "name": "list_patterns_by_category",
+        "response": {
+          "result": "behavioral (поведінкові): observer, strategy"
+        }
+      }
+    ]
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [
+      {
+        "name": "lookup_pattern",
+        "args": {
+          "name": "observer"
+        }
+      }
+    ],
+    "function_responses": []
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": [
+      {
+        "name": "lookup_pattern",
+        "response": {
+          "result": "observer [behavioral]: Observer (Спостерігач): визначає залежність «один до багатьох» між об'єктами: коли стан одного об'єкта змінюється, усі залежні від нього об'єкти автоматично сповіщаються й оновлюються. Інші назви в GoF — Dependents, Publish-Subscribe."
+        }
+      }
+    ]
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [
+      {
+        "name": "lookup_pattern",
+        "args": {
+          "name": "strategy"
+        }
+      }
+    ],
+    "function_responses": []
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": [
+      {
+        "name": "lookup_pattern",
+        "response": {
+          "result": "strategy [behavioral]: Strategy (Стратегія): визначає сімейство алгоритмів, інкапсулює кожен із них і робить їх взаємозамінними, тож алгоритм можна змінювати незалежно від клієнтів, які ним користуються. Інша назва в GoF — Policy."
+        }
+      }
+    ]
+  },
+  {
+    "author": "adk_agent",
+    "function_calls": [],
+    "function_responses": []
+  }
+]
